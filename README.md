@@ -117,5 +117,7 @@ Process only documents you are allowed to use. Private and internal network addr
 - [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Zero-browser `llms.txt` & sitemap docs crawler to 500-token RAG Markdown chunks (`$2/1k`).
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
-- [Free Live AI Search, Podcast RSS & Email MX Checkers (Browser)](https://vimplement-tools.pages.dev) — Run instant zero-signup browser checks backed by these APIs.
-- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Copy-paste MCP server setup & importable n8n JSON templates for all vimplement Actors.
+- [14 Free Live Browser Tools](https://vimplement-tools.pages.dev) — Zero-signup live checkers across our data & AI tools.
+- [15 Free n8n Workflows & MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Ready-to-import n8n workflows & Claude/Cursor MCP templates for all [16+ Zero-Proxy Apify APIs](https://apify.com/vimplement).
+
+> **Need a custom Slack/HubSpot/Clay daily alert pipeline?** Book a $299 flat 48h setup: https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation
