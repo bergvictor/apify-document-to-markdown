@@ -1,0 +1,21 @@
+{
+  "title": "Batch convert PDF, Word, Excel and PowerPoint to Markdown",
+  "description": "Convert four public US government files in one run, two at a time: a NOAA storm report (PDF), a USGS report template (Word), the US Census state population workbook (Excel) and a NOAA briefing deck (PowerPoint). Each file becomes one dataset row with its Markdown and tables. Replace the sample links with files you are allowed to process, or upload them. OCR is off.",
+  "input": {
+    "urls": [
+      "https://www.nhc.noaa.gov/data/tcr/AL022023_Arlene.pdf",
+      "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/FIM_SIM_pamphlet_template_Oct2017.docx",
+      "https://www2.census.gov/programs-surveys/popest/tables/2020-2023/state/totals/NST-EST2023-POP.xlsx",
+      "https://downloads.psl.noaa.gov/BLO/Air-Sea/calwater2/ppt/fairall_CALWATER2_Ship_briefing.pptx"
+    ],
+    "outputFormat": "markdown",
+    "ocr": "off",
+    "extractTables": true,
+    "includePages": false,
+    "chunkSize": 0,
+    "chunkOverlap": 0,
+    "maxPages": 20,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 2
+  }
+}

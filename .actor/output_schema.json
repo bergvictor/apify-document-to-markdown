@@ -1,0 +1,19 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "PDF & Document to Markdown output",
+    "description": "One item per input document in the default dataset, plus a run summary (documents processed, failed, skipped, OCR pages) in the default key-value store.",
+    "properties": {
+        "documents": {
+            "type": "string",
+            "title": "Documents",
+            "description": "One item per document: status, document type, pages, OCR pages, word count, language, Markdown and/or text, tables, RAG chunks, metadata and warnings. Failed documents carry the error and are not charged.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        },
+        "summary": {
+            "type": "string",
+            "title": "Run summary",
+            "description": "OUTPUT record: documents ok / failed / skipped, OCR pages, the OCR setup used and whether the maximum charge was reached.",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Word document (DOCX) to Markdown with tables",
+  "description": "Convert the public USGS flood-inundation report template (Word DOCX) to Markdown with its headings, links and tables kept, each table also as CSV. Replace the sample link with a Word file you are allowed to process, or upload one, then download the dataset as JSON. OCR is off.",
+  "input": {
+    "urls": [
+      "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/FIM_SIM_pamphlet_template_Oct2017.docx"
+    ],
+    "outputFormat": "markdown",
+    "ocr": "off",
+    "extractTables": true,
+    "includePages": false,
+    "chunkSize": 0,
+    "chunkOverlap": 0,
+    "maxPages": 20,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 1
+  }
+}

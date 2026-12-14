@@ -1,0 +1,18 @@
+{
+  "title": "PDF to RAG chunks with page references",
+  "description": "Turn the public NOAA sample report into overlapping 500-token chunks with page ranges for your RAG pipeline. Replace the sample URL with a text PDF you are allowed to process. OCR is off.",
+  "input": {
+    "urls": [
+      "https://www.nhc.noaa.gov/data/tcr/AL022023_Arlene.pdf"
+    ],
+    "outputFormat": "markdown",
+    "ocr": "off",
+    "extractTables": true,
+    "includePages": true,
+    "chunkSize": 500,
+    "chunkOverlap": 50,
+    "maxPages": 20,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 1
+  }
+}

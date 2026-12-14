@@ -1,0 +1,18 @@
+{
+  "title": "PDF to Markdown, text and tables",
+  "description": "Extract Markdown, plain text and tables from the public NOAA sample report. Replace the sample URL with your own permitted text PDF, then download the dataset as JSON. OCR is off.",
+  "input": {
+    "urls": [
+      "https://www.nhc.noaa.gov/data/tcr/AL022023_Arlene.pdf"
+    ],
+    "outputFormat": "both",
+    "ocr": "off",
+    "extractTables": true,
+    "includePages": true,
+    "chunkSize": 0,
+    "chunkOverlap": 0,
+    "maxPages": 20,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 1
+  }
+}

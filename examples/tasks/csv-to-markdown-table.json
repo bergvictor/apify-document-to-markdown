@@ -1,0 +1,18 @@
+{
+  "title": "CSV file to a Markdown table for LLMs and reports",
+  "description": "Turn a CSV file into one Markdown table, with a CSV copy in the tables field. The sample is the public US Census state population change file for 2020-2023 (66 rows, 31 columns). Comma, semicolon, tab and pipe delimiters are detected, and up to 5,000 rows are kept. Replace the sample link with a CSV you are allowed to process. OCR is off.",
+  "input": {
+    "urls": [
+      "https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/state/totals/NST-EST2023-POPCHG2020_2023.csv"
+    ],
+    "outputFormat": "markdown",
+    "ocr": "off",
+    "extractTables": true,
+    "includePages": false,
+    "chunkSize": 0,
+    "chunkOverlap": 0,
+    "maxPages": 20,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 1
+  }
+}

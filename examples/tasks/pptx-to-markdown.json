@@ -1,0 +1,18 @@
+{
+  "title": "PowerPoint (PPTX) to Markdown, one section per slide",
+  "description": "Convert a public NOAA research briefing deck (PowerPoint PPTX) to Markdown, with each slide title as a heading and the slide text below it. Replace the sample link with a PowerPoint file you are allowed to process, or upload one, then download the dataset as JSON. OCR is off.",
+  "input": {
+    "urls": [
+      "https://downloads.psl.noaa.gov/BLO/Air-Sea/calwater2/ppt/fairall_CALWATER2_Ship_briefing.pptx"
+    ],
+    "outputFormat": "markdown",
+    "ocr": "off",
+    "extractTables": true,
+    "includePages": false,
+    "chunkSize": 0,
+    "chunkOverlap": 0,
+    "maxPages": 20,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 1
+  }
+}

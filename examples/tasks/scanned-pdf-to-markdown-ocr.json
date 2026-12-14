@@ -1,0 +1,22 @@
+{
+  "title": "Scanned PDF to Markdown with OCR",
+  "description": "Read a scanned PDF that has no text layer: pages 2-4 of a 64-page public NOAA scan from 1969, the typed preliminary report on Hurricane Camille. OCR on auto reads only pages without text, and each page shows its OCR confidence. Replace the sample link with a scanned PDF you are allowed to process. OCR'd pages are charged per page.",
+  "input": {
+    "urls": [
+      "https://www.nhc.noaa.gov/pdf/TCR-1969Camille.pdf"
+    ],
+    "outputFormat": "markdown",
+    "ocr": "auto",
+    "ocrLanguages": [
+      "eng"
+    ],
+    "pageRange": "2-4",
+    "extractTables": false,
+    "includePages": true,
+    "chunkSize": 0,
+    "chunkOverlap": 0,
+    "maxPages": 10,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 1
+  }
+}

@@ -1,0 +1,104 @@
+{
+    "title": "PDF & Document to Markdown",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "urls": {
+            "title": "Document URLs",
+            "type": "array",
+            "description": "Public links to the documents to convert: PDF (text or scanned), PNG/JPG/TIFF images, DOCX, PPTX, XLSX, CSV, TXT/Markdown and HTML pages. The file type is detected from the file itself, so links without an extension work too. Leave empty if you upload files below.",
+            "editor": "stringList",
+            "prefill": ["https://arxiv.org/pdf/1706.03762"]
+        },
+        "files": {
+            "title": "Upload files",
+            "type": "array",
+            "description": "Upload documents from your computer instead of, or as well as, links. Apify keeps each upload in a key-value store you choose: temporary storage is deleted after your data retention period, permanent storage stays until you delete it. Same file types and price as links.",
+            "editor": "fileupload"
+        },
+        "outputFormat": {
+            "title": "Output format",
+            "type": "string",
+            "description": "Markdown keeps headings, lists and tables (best for LLMs and RAG). Text is plain text. Both returns both fields.",
+            "editor": "select",
+            "enum": ["markdown", "text", "both"],
+            "enumTitles": ["Markdown (recommended)", "Plain text", "Both"],
+            "default": "markdown"
+        },
+        "ocr": {
+            "title": "OCR (scanned pages and images)",
+            "type": "string",
+            "description": "Auto reads only pages without a text layer (scans) with OCR. Always runs OCR on every page. Off never runs OCR. OCR'd pages are charged per page.",
+            "editor": "select",
+            "enum": ["auto", "always", "off"],
+            "enumTitles": ["Auto: only pages without text (recommended)", "Always", "Off"],
+            "default": "auto"
+        },
+        "ocrLanguages": {
+            "title": "OCR languages",
+            "type": "array",
+            "description": "Tesseract language codes, e.g. eng, nor, swe, dan, fin, deu, fra, spa, ita, por, nld, pol (preinstalled). Other Tesseract languages (e.g. jpn, chi_sim, ara) are downloaded automatically. Use several for mixed documents.",
+            "editor": "stringList",
+            "default": ["eng"]
+        },
+        "pageRange": {
+            "title": "Page range",
+            "type": "string",
+            "description": "Optional pages to extract, 1-based: e.g. '1-5,8,10-'. Empty = all pages (up to the maximum below).",
+            "editor": "textfield"
+        },
+        "maxPages": {
+            "title": "Maximum pages per document",
+            "type": "integer",
+            "description": "Extraction stops after this many pages of each document.",
+            "minimum": 1,
+            "maximum": 2000,
+            "default": 200
+        },
+        "extractTables": {
+            "title": "Extract tables",
+            "type": "boolean",
+            "description": "Detect tables in PDFs and return each as Markdown and CSV in the 'tables' field (also kept in the Markdown).",
+            "default": true
+        },
+        "includePages": {
+            "title": "Include per-page text",
+            "type": "boolean",
+            "description": "Add a 'pages' list with the text of each page and whether it was OCR'd.",
+            "default": true
+        },
+        "chunkSize": {
+            "title": "Chunk size for RAG (tokens)",
+            "type": "integer",
+            "description": "Split the document into chunks of about this many tokens for embeddings and RAG, keeping headings, paragraphs and tables together. 0 = no chunks.",
+            "minimum": 0,
+            "maximum": 8000,
+            "default": 0,
+            "prefill": 500
+        },
+        "chunkOverlap": {
+            "title": "Chunk overlap (tokens)",
+            "type": "integer",
+            "description": "Tokens repeated from the end of one chunk at the start of the next (only with a chunk size).",
+            "minimum": 0,
+            "maximum": 2000,
+            "default": 100
+        },
+        "maxFileSizeMb": {
+            "title": "Maximum file size (MB)",
+            "type": "integer",
+            "description": "Larger files are skipped with an error (not charged).",
+            "minimum": 1,
+            "maximum": 200,
+            "default": 50
+        },
+        "maxConcurrency": {
+            "title": "Documents in parallel",
+            "type": "integer",
+            "description": "How many documents are processed at the same time. Raise the run memory for higher values.",
+            "minimum": 1,
+            "maximum": 8,
+            "default": 2
+        }
+    }
+}

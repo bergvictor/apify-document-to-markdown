@@ -1,0 +1,18 @@
+{
+  "title": "PDF to plain text for search indexes and LLM prompts",
+  "description": "Extract the plain text of the public NIST Cybersecurity Framework (CSF) 2.0, 32 pages, with no Markdown formatting, for search indexes, text analysis and LLM prompts. The text of each page is also in the pages field. Replace the sample link with a text PDF you are allowed to process. OCR is off.",
+  "input": {
+    "urls": [
+      "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+    ],
+    "outputFormat": "text",
+    "ocr": "off",
+    "extractTables": false,
+    "includePages": true,
+    "chunkSize": 0,
+    "chunkOverlap": 0,
+    "maxPages": 40,
+    "maxFileSizeMb": 20,
+    "maxConcurrency": 1
+  }
+}

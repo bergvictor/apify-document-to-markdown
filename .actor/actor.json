@@ -1,0 +1,20 @@
+{
+    "actorSpecification": 1,
+    "name": "document-to-markdown",
+    "title": "PDF & Document to Markdown: OCR, Tables, RAG Chunks",
+    "description": "Convert PDFs, scanned images, Word, PowerPoint, Excel, CSV and HTML into clean Markdown or text with tables, OCR for scanned pages (12 languages preinstalled) and token-sized chunks for RAG and LLM pipelines.",
+    "version": "1.2",
+    "buildTag": "latest",
+    "minMemoryMbytes": 512,
+    "maxMemoryMbytes": 8192,
+    "defaultMemoryMbytes": 1024,
+    "dockerfile": "../Dockerfile",
+    "dockerContextDir": "../",
+    "readme": "../README.md",
+    "changelog": "../CHANGELOG.md",
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    }
+}

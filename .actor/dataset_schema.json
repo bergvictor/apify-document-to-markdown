@@ -1,0 +1,55 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "url": { "type": "string", "description": "The document URL from the input." },
+            "status": { "type": "string", "description": "ok or error." },
+            "error": { "type": ["string", "null"], "description": "Why the document could not be extracted (not charged)." },
+            "fileName": { "type": ["string", "null"] },
+            "documentType": { "type": ["string", "null"], "description": "pdf, image, docx, pptx, xlsx, csv, html or text." },
+            "pageCount": { "type": ["integer", "null"] },
+            "pagesExtracted": { "type": ["integer", "null"] },
+            "ocrPages": { "type": ["integer", "null"], "description": "Pages read by OCR (charged per page)." },
+            "language": { "type": ["string", "null"] },
+            "wordCount": { "type": ["integer", "null"] },
+            "markdown": { "type": ["string", "null"] },
+            "text": { "type": ["string", "null"] },
+            "pages": { "type": ["array", "null"] },
+            "tables": { "type": ["array", "null"] },
+            "chunks": { "type": ["array", "null"] },
+            "metadata": { "type": ["object", "null"] },
+            "warnings": { "type": ["array", "null"] }
+        },
+        "required": ["url", "status"]
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["url", "status", "documentType", "pagesExtracted", "ocrPages", "wordCount", "language", "error"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "url": { "label": "URL", "format": "link" },
+                    "status": { "label": "Status" },
+                    "documentType": { "label": "Type" },
+                    "pagesExtracted": { "label": "Pages" },
+                    "ocrPages": { "label": "OCR pages" },
+                    "wordCount": { "label": "Words" },
+                    "language": { "label": "Language" },
+                    "error": { "label": "Error" }
+                }
+            }
+        },
+        "markdown": {
+            "title": "Markdown",
+            "transformation": { "fields": ["url", "markdown"] },
+            "display": {
+                "component": "table",
+                "properties": { "url": { "label": "URL", "format": "link" }, "markdown": { "label": "Markdown" } }
+            }
+        }
+    }
+}
