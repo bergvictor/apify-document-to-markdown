@@ -115,16 +115,16 @@ Process only documents you are allowed to use. Private and internal network addr
 
 ## Official Global MCP Registry & Interactive Setup Hubs
 
-Connect this Actor alongside all **20 Zero-Proxy Apify APIs** in seconds:
+Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
 
 - **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
-- **19 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
-- **18 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers across our data & AI APIs.
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom RAG / Slack / HubSpot / n8n setup](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation) — live in 48 hours, fixed price, no retainers.
+- **21 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **20 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers across our data & AI APIs.
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom RAG / Slack / HubSpot / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
 
-## More Fast Zero-Proxy APIs by vimplement (20 Total)
+## More Fast Zero-Proxy APIs by vimplement (22 Total)
 - [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Zero-browser `llms.txt` & sitemap docs crawler to 500-token RAG Markdown chunks (`$2/1k`).
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
-- [Browse all 20 Zero-Proxy Apify APIs](https://apify.com/vimplement) — PDF/OCR Markdown, ATS jobs, SEC Form 13F/4/D, USASpending, SAM.gov, Federal Register, OpenFDA, EU TED, ClinicalTrials & more.
+- [Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement) — PDF/OCR Markdown, ATS jobs, SEC Form 13F/4/D, USASpending, SAM.gov, Federal Register, OpenFDA, EU TED, ClinicalTrials & more.
