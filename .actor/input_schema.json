@@ -1,5 +1,6 @@
 {
     "title": "PDF & Document to Markdown",
+    "description": "Convert PDFs, scanned images (12-language OCR), DOCX, PPTX, XLSX, CSV & HTML into clean LLM Markdown, Markdown/CSV tables & 500-token RAG chunks ($4/1k docs, failed docs free). Click Start to test on the 15-page Attention Is All You Need PDF in ~7s — or try URL-to-Markdown free at https://vimplement-tools.pages.dev/llm-markdown-converter/.",
     "type": "object",
     "schemaVersion": 1,
     "properties": {

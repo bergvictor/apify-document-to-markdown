@@ -3,7 +3,23 @@
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/oMjeJUXXMjM/maxresdefault.jpg)](https://youtu.be/oMjeJUXXMjM)
 > **Watch the live walkthrough:** [PDF, OCR & DOCX to Clean RAG Markdown Automatically ($4/1k | n8n + MCP Demo)](https://youtu.be/oMjeJUXXMjM)
 
-Turn **PDFs, scanned documents, images, Word, PowerPoint, Excel, CSV and HTML** into clean **Markdown or plain text** – with **tables**, **OCR for scanned pages** and **token-sized chunks for RAG and LLM pipelines**. Paste document URLs or upload files, then get one clean JSON item per document.
+Turn **PDFs, scanned documents, images, Word, PowerPoint, Excel, CSV and HTML** into clean **Markdown or plain text** for **`$4` per 1,000 documents** – with **tables (Markdown + CSV)**, **automatic OCR for scanned pages** and **token-sized chunks for RAG and LLM pipelines**. Paste document URLs or upload files, then get one clean JSON item per document.
+
+> **Try it free in your browser (zero signup):** [URL to Clean LLM Markdown & 500-Token RAG Chunks Converter](https://vimplement-tools.pages.dev/llm-markdown-converter/) — test Markdown & RAG chunking instantly. Comparing RAG / parsing costs? See the [B2B Lead Enrichment & LLM RAG API Suite ($2–$5/1k vs Firecrawl, LlamaParse & Unstructured.io)](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/).
+
+### Quickstart: Connect to Claude Code / Cursor (MCP) in 10 Seconds
+
+```bash
+claude mcp add --transport http vimplement-pdf-md "https://mcp.apify.com/?actors=vimplement/document-to-markdown" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+```
+
+| Solution | Cost Model | Multi-Page Text PDF (15 pages) | OCR + Tables + RAG Chunks |
+|---|---|---|---|
+| **vimplement/document-to-markdown** | **`$4 / 1,000 docs`** (`$0.004/doc` flat, `$0.008/OCR page` only on scans, `$5/mo` free tier) | **`$0.004` flat** (failed docs free) | Built-in Markdown + CSV tables + 12-lang OCR + token chunks |
+| **LlamaParse / Firecrawl** | `$3 / 1k pages` or `$16–$333 / mo` SaaS plans | `$0.045+` per 15-page PDF (~11x higher) | Per-page / monthly plan limits |
+| **Unstructured.io** | `$250+ / mo` platform commitment | High fixed monthly floor | Enterprise setup overhead |
+
+**Need a custom PDF/OCR-to-RAG pipeline wired into Pinecone, Supabase, n8n, or Slack?** Grab [22 free MIT n8n workflows](https://vimplement-tools.pages.dev/n8n-templates/) or [book a fixed `$299` 48-hour Done-For-You setup](https://vimplement-tools.pages.dev/dfy-setup/) (`$0` monthly retainer).
 
 - **Markdown that keeps the structure** – headings, paragraphs, bullet and numbered lists, and tables in reading order. Multi-column PDF pages are read column by column.
 - **Tables** – detected in PDFs and returned separately as Markdown and CSV (and kept in the Markdown).
@@ -106,7 +122,25 @@ Pay per event – you pay only for results:
 
 ## Quickstart: AI Agents (MCP) & n8n HTTP Node
 
-- **Claude / Cursor / Windsurf MCP Server URL:** `https://mcp.apify.com/?actors=vimplement/document-to-markdown`
+**Claude Code CLI (1-liner):**
+```bash
+claude mcp add --transport http vimplement-pdf-md "https://mcp.apify.com/?actors=vimplement/document-to-markdown" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+```
+
+**Cursor / Claude Desktop (`mcp.json`):**
+```json
+{
+  "mcpServers": {
+    "vimplement-pdf-md": {
+      "url": "https://mcp.apify.com/?actors=vimplement/document-to-markdown",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
 - **n8n / Make / cURL Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~document-to-markdown/run-sync-get-dataset-items` with header `Authorization: Bearer YOUR_APIFY_TOKEN` and body `{"urls": ["https://arxiv.org/pdf/1706.03762"], "chunkSize": 500}`
 
 ## Legal and privacy
@@ -117,10 +151,12 @@ Process only documents you are allowed to use. Private and internal network addr
 
 Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
 
+- **Free Live Browser Markdown & RAG Converter (no signup):** [vimplement-tools.pages.dev/llm-markdown-converter/](https://vimplement-tools.pages.dev/llm-markdown-converter/) — convert URLs to YAML-frontmatter Markdown & 500-token RAG chunks instantly.
+- **Commercial Pricing Comparison:** [B2B Lead Enrichment & LLM RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) — compare `$2–$5/1k` PPE vs Firecrawl, LlamaParse, Unstructured.io, Clay & Apollo.
 - **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
-- **21 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
-- **20 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers across our data & AI APIs.
+- **22 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers across our data, compliance & AI APIs.
 - **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom RAG / Slack / HubSpot / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
 
 ## More Fast Zero-Proxy APIs by vimplement (22 Total)
